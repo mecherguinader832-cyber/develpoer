@@ -1,0 +1,60 @@
+#subscribe {
+  background-color: rgb(146, 19, 19);
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-size: 30px;
+}
+#subscribe:hover {
+  background-color: rgb(200, 30, 30);
+}
+#join {
+  background-color: rgb(242, 245, 247);
+  color: rgb(14, 133, 246);
+  padding: 10px 16px;
+  border: solid 2px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  text-transform: uppercase;
+  font-size: 30px;
+  transition: 0.2s;
+  margin-left: 10px;
+  font-family: "Roboto", sans-serif;
+}
+#join:hover {
+  background-color: rgb(11, 152, 234);
+  color: white;
+}
+#tweet {
+  background-color: rgb(14, 133, 246);
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  text-transform: capitalize;
+  font-size: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+#tweet:hover {
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+#motion {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 5px solid #fff;
+}
